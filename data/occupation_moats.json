@@ -1,0 +1,146 @@
+[
+  {
+    "id": "nurse",
+    "tribe": "healthcare",
+    "role": "Registered Nurse / NP",
+    "adCacUsd": [112, 136],
+    "trialPayUsd": [30, 75],
+    "aiFailureModes": [
+      "EHR shift-handoff exceptions & real bedside triage nuance",
+      "Insurance prior-authorization wording & clinical denial traps",
+      "Alert fatigue & patient-safety edge cases AI demos miss"
+    ]
+  },
+  {
+    "id": "teacher",
+    "tribe": "educator",
+    "role": "K-12 Teacher / Professor",
+    "adCacUsd": [74, 108],
+    "trialPayUsd": [20, 55],
+    "aiFailureModes": [
+      "IEP / 504 classroom accommodations & real student pacing",
+      "District grading rubric alignment & plagiarism false-positives",
+      "Parent communication tone & real classroom behavior context"
+    ]
+  },
+  {
+    "id": "accountant",
+    "tribe": "finance",
+    "role": "Accountant / Bookkeeper / CPA",
+    "adCacUsd": [98, 134],
+    "trialPayUsd": [30, 75],
+    "aiFailureModes": [
+      "Multi-state sales-tax nexus & messy QuickBooks reconciliations",
+      "Audit-trail provenance where one hallucinated line fails review",
+      "Month-end close exceptions & vendor invoice discrepancies"
+    ]
+  },
+  {
+    "id": "office_ops",
+    "tribe": "office",
+    "role": "Office Manager / Executive Ops",
+    "adCacUsd": [72, 105],
+    "trialPayUsd": [20, 50],
+    "aiFailureModes": [
+      "Cross-tool calendar, vendor & procurement approval chains",
+      "Unwritten company SOP exceptions that break generic AI agents",
+      "Meeting-to-action follow-through across non-technical teams"
+    ]
+  },
+  {
+    "id": "creator",
+    "tribe": "creator",
+    "role": "Designer / Copywriter / Creator",
+    "adCacUsd": [68, 96],
+    "trialPayUsd": [15, 45],
+    "aiFailureModes": [
+      "True brand-voice taste & spotting generic AI slop immediately",
+      "Print, packaging & real-client revision constraints",
+      "Audience emotional resonance & conversion hierarchy"
+    ]
+  },
+  {
+    "id": "sales_recruiter",
+    "tribe": "finance",
+    "role": "B2B Sales / Recruiter",
+    "adCacUsd": [88, 128],
+    "trialPayUsd": [25, 65],
+    "aiFailureModes": [
+      "Multi-stakeholder buyer objection nuance & deal timing",
+      "Spotting authentic candidate signal vs. AI-padded resumes",
+      "Real CRM hygiene & human trust-building on live calls"
+    ]
+  },
+  {
+    "id": "pharmacist",
+    "tribe": "healthcare",
+    "role": "Pharmacist / Clinic Coordinator",
+    "adCacUsd": [104, 132],
+    "trialPayUsd": [25, 70],
+    "aiFailureModes": [
+      "Drug-interaction context & formulary substitution workarounds",
+      "Patient adherence barriers & real-world dosage confusion",
+      "Payer claim rejections that require human clinical judgment"
+    ]
+  },
+  {
+    "id": "paralegal",
+    "tribe": "finance",
+    "role": "Paralegal / Compliance Specialist",
+    "adCacUsd": [102, 136],
+    "trialPayUsd": [30, 75],
+    "aiFailureModes": [
+      "Jurisdictional court-filing quirks & strict deadline liability",
+      "Contract redline traps & zero-tolerance citation verification",
+      "Regulatory audit evidence trails AI summaries routinely drop"
+    ]
+  },
+  {
+    "id": "smb_owner",
+    "tribe": "creator",
+    "role": "Small Business Owner / Operator",
+    "adCacUsd": [82, 118],
+    "trialPayUsd": [20, 60],
+    "aiFailureModes": [
+      "Cash-flow seasonality & real local supplier disruptions",
+      "De-escalating real customer complaints without losing margin",
+      "Zero-IT-team software onboarding that must work in 5 minutes"
+    ]
+  },
+  {
+    "id": "support_lead",
+    "tribe": "office",
+    "role": "Customer Support / Success Lead",
+    "adCacUsd": [68, 98],
+    "trialPayUsd": [15, 45],
+    "aiFailureModes": [
+      "High-emotion refund triage & VIP churn-save judgment",
+      "Reproducing messy multi-step customer bugs across devices",
+      "Knowing when an AI chatbot makes an angry user cancel"
+    ]
+  },
+  {
+    "id": "logistics",
+    "tribe": "office",
+    "role": "Logistics / Supply Chain Ops",
+    "adCacUsd": [78, 114],
+    "trialPayUsd": [20, 55],
+    "aiFailureModes": [
+      "Customs hold rerouting & carrier exception fee disputes",
+      "Warehouse dock cutoff triage when shipments slip last minute",
+      "Vendor lead-time reality vs. optimistic ERP forecasts"
+    ]
+  },
+  {
+    "id": "household",
+    "tribe": "household",
+    "role": "Everyday Household Manager",
+    "adCacUsd": [68, 92],
+    "trialPayUsd": [10, 40],
+    "aiFailureModes": [
+      "Real family grocery, utility & subscription budget tradeoffs",
+      "Kitchen, home-tech & consumer app usability on a busy evening",
+      "Spotting confusing checkout flows & hidden dark patterns"
+    ]
+  }
+]
